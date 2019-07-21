@@ -1,4 +1,4 @@
-Dodate šine
+Dodate šine i voz
 
 # plan za sledeći update
--Dodati sam voz sa topom
+omogućiti pokretanje voza i nameštanje cevi
