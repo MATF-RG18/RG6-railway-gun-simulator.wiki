@@ -1,2 +1,2 @@
-Dorađen Readme, ubačeni komentari u kod
+Dorađen Readme, ubačeni komentari u kod.
 Projekat je završen
